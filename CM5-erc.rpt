@@ -1,0 +1,574 @@
+ERC report (2026-06-11T15:03:16, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_not_connected]: 根图纸中的层次标签 'ETH_PI{ETH}' 无法连接到不存在的父图纸
+    ; error
+    @(45.72 mm, 88.90 mm): Hierarchical Label 'ETH_PI{ETH}'
+[pin_not_connected]: 根图纸中的层次标签 'TACHO' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 96.52 mm): Hierarchical Label 'TACHO'
+[pin_not_connected]: 根图纸中的层次标签 'EEPROM_nWP' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 101.60 mm): Hierarchical Label 'EEPROM_nWP'
+[pin_not_connected]: 根图纸中的层次标签 'MISO_GPIO19' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 109.22 mm): Hierarchical Label 'MISO_GPIO19'
+[pin_not_connected]: 根图纸中的层次标签 'ID_SD' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 121.92 mm): Hierarchical Label 'ID_SD'
+[pin_not_connected]: 根图纸中的层次标签 'RST_GPIO27' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 137.16 mm): Hierarchical Label 'RST_GPIO27'
+[pin_not_connected]: 根图纸中的层次标签 'SCL1_IO3' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 147.32 mm): Hierarchical Label 'SCL1_IO3'
+[pin_not_connected]: 根图纸中的层次标签 'SDA1_IO2' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 149.86 mm): Hierarchical Label 'SDA1_IO2'
+[pin_not_connected]: 根图纸中的层次标签 'GPIO_VREF' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 175.26 mm): Hierarchical Label 'GPIO_VREF'
+[pin_not_connected]: 根图纸中的层次标签 'SCL0' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 177.80 mm): Hierarchical Label 'SCL0'
+[pin_not_connected]: 根图纸中的层次标签 'SDA0' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 180.34 mm): Hierarchical Label 'SDA0'
+[pin_not_connected]: 根图纸中的层次标签 '3V3_CM4' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 182.88 mm): Hierarchical Label '3V3_CM4'
+[pin_not_connected]: 根图纸中的层次标签 '1V8_CM4' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 187.96 mm): Hierarchical Label '1V8_CM4'
+[pin_not_connected]: 根图纸中的层次标签 'PWR_BUT' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 193.04 mm): Hierarchical Label 'PWR_BUT'
+[pin_not_connected]: 根图纸中的层次标签 'CC1' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 195.58 mm): Hierarchical Label 'CC1'
+[pin_not_connected]: 根图纸中的层次标签 'CAM_GPIO1' 无法连接到不存在的父图纸
+    ; error
+    @(69.85 mm, 203.20 mm): Hierarchical Label 'CAM_GPIO1'
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(86.36 mm, 96.52 mm): Symbol Module301 Pin 16 [FAN_TACHO, Input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(86.36 mm, 175.26 mm): Symbol Module301 Pin 78 [GPIO_VREF(1.8v/3.3v_Input), Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(147.32 mm, 78.74 mm): Symbol Module301 Pin 1 [GND, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(147.32 mm, 175.26 mm): Symbol Module301 Pin 77 [+5v_(Input), Power input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(147.32 mm, 195.58 mm): Symbol Module301 Pin 93 [nRPIBOOT, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(147.32 mm, 203.20 mm): Symbol Module301 Pin 99 [PMIC_ENABLE, Input, Line]
+[pin_not_connected]: 根图纸中的层次标签 'DC_GPI25' 无法连接到不存在的父图纸
+    ; error
+    @(161.29 mm, 129.54 mm): Hierarchical Label 'DC_GPI25'
+[pin_not_connected]: 根图纸中的层次标签 'BL_GPIO24' 无法连接到不存在的父图纸
+    ; error
+    @(161.29 mm, 134.62 mm): Hierarchical Label 'BL_GPIO24'
+[pin_not_connected]: 根图纸中的层次标签 'CS_GPIO18' 无法连接到不存在的父图纸
+    ; error
+    @(161.29 mm, 139.70 mm): Hierarchical Label 'CS_GPIO18'
+[pin_not_connected]: 根图纸中的层次标签 'ETH_nLED_ACTIVITY' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 96.52 mm): Hierarchical Label 'ETH_nLED_ACTIVITY'
+[pin_not_connected]: 根图纸中的层次标签 'nLED_SPEED_100_1000' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 99.06 mm): Hierarchical Label 'nLED_SPEED_100_1000'
+[pin_not_connected]: 根图纸中的层次标签 'PWM' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 101.60 mm): Hierarchical Label 'PWM'
+[pin_not_connected]: 根图纸中的层次标签 'nLED_ACTIVITY' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 104.14 mm): Hierarchical Label 'nLED_ACTIVITY'
+[pin_not_connected]: 根图纸中的层次标签 'SCLK_GPIO21' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 109.22 mm): Hierarchical Label 'SCLK_GPIO21'
+[pin_not_connected]: 根图纸中的层次标签 'MOSI_GPIO20' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 111.76 mm): Hierarchical Label 'MOSI_GPIO20'
+[pin_not_connected]: 根图纸中的层次标签 'ID_SC' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 121.92 mm): Hierarchical Label 'ID_SC'
+[pin_not_connected]: 根图纸中的层次标签 '+5V' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 175.26 mm): Hierarchical Label '+5V'
+[pin_not_connected]: 根图纸中的层次标签 'nRPIBOOT' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 195.58 mm): Hierarchical Label 'nRPIBOOT'
+[pin_not_connected]: 根图纸中的层次标签 'PI_nLED_PWR' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 198.12 mm): Hierarchical Label 'PI_nLED_PWR'
+[pin_not_connected]: 根图纸中的层次标签 'CAM_GPIO0' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 200.66 mm): Hierarchical Label 'CAM_GPIO0'
+[pin_not_connected]: 根图纸中的层次标签 'GLOBAL_EN' 无法连接到不存在的父图纸
+    ; error
+    @(163.83 mm, 203.20 mm): Hierarchical Label 'GLOBAL_EN'
+[pin_not_connected]: 根图纸中的层次标签 'HDMI_PI{HDMI}' 无法连接到不存在的父图纸
+    ; error
+    @(231.14 mm, 215.90 mm): Hierarchical Label 'HDMI_PI{HDMI}'
+[pin_not_connected]: 根图纸中的层次标签 'USB2P{USB}' 无法连接到不存在的父图纸
+    ; error
+    @(240.03 mm, 132.08 mm): Hierarchical Label 'USB2P{USB}'
+[pin_not_connected]: 根图纸中的层次标签 'PCIE_PI{PCIE}' 无法连接到不存在的父图纸
+    ; error
+    @(241.30 mm, 48.26 mm): Hierarchical Label 'PCIE_PI{PCIE}'
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(267.97 mm, 81.28 mm): Symbol Module302 Pin 102 [PCIe_nCLKREQ, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(267.97 mm, 83.82 mm): Symbol Module302 Pin 104 [PCIE_nWAKE, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(267.97 mm, 99.06 mm): Symbol Module302 Pin 116 [PCIe_RX_P, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(267.97 mm, 101.60 mm): Symbol Module302 Pin 118 [PCIe_RX_N, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 81.28 mm): Symbol Module302 Pin 101 [USB_OTG_ID, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 99.06 mm): Symbol Module302 Pin 115 [MIPI0_D0_N, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 101.60 mm): Symbol Module302 Pin 117 [MIPI0_D0_P, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 106.68 mm): Symbol Module302 Pin 121 [MIPI0_D1_N, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 109.22 mm): Symbol Module302 Pin 123 [MIPI0_D1_P, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 114.30 mm): Symbol Module302 Pin 127 [MIPI0_C_N, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 116.84 mm): Symbol Module302 Pin 129 [MIPI0_C_P, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 121.92 mm): Symbol Module302 Pin 133 [MIPI0_D2_N, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 124.46 mm): Symbol Module302 Pin 135 [MIPI0_D2_P, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 129.54 mm): Symbol Module302 Pin 139 [MIPI0_D3_N, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 132.08 mm): Symbol Module302 Pin 141 [MIPI0_D3_P, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(328.93 mm, 147.32 mm): Symbol Module302 Pin 153 [HDMI0_HOTPLUG, Input, Line]
+[pin_not_connected]: 根图纸中的层次标签 'USBOTG_ID' 无法连接到不存在的父图纸
+    ; error
+    @(331.47 mm, 78.74 mm): Hierarchical Label 'USBOTG_ID'
+[pin_not_connected]: 根图纸中的层次标签 'VBUS_EN' 无法连接到不存在的父图纸
+    ; error
+    @(335.28 mm, 93.98 mm): Hierarchical Label 'VBUS_EN'
+[pin_not_connected]: 根图纸中的层次标签 'USB_PI{USB}' 无法连接到不存在的父图纸
+    ; error
+    @(344.17 mm, 72.39 mm): Hierarchical Label 'USB_PI{USB}'
+[pin_not_connected]: 根图纸中的层次标签 'DPHY0_P{DPHY}' 无法连接到不存在的父图纸
+    ; error
+    @(358.14 mm, 88.90 mm): Hierarchical Label 'DPHY0_P{DPHY}'
+[net_not_bus_member]: 网络 /ETH_PI.TRD1_P 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(55.88 mm, 78.74 mm): Bus to wire entry
+    @(55.88 mm, 78.74 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /ETH_PI.TRD1_N 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(55.88 mm, 81.28 mm): Bus to wire entry
+    @(55.88 mm, 78.74 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /ETH_PI.TRD0_N 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(55.88 mm, 86.36 mm): Bus to wire entry
+    @(55.88 mm, 86.36 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /ETH_PI.TRD0_P 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(55.88 mm, 88.90 mm): Bus to wire entry
+    @(45.72 mm, 88.90 mm): Horizontal Bus, length 10.16 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(58.42 mm, 81.28 mm): Label 'ETH_PI.TRD1_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(58.42 mm, 83.82 mm): Label 'ETH_PI.TRD1_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(58.42 mm, 88.90 mm): Label 'ETH_PI.TRD0_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(58.42 mm, 91.44 mm): Label 'ETH_PI.TRD0_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 96.52 mm): Hierarchical Label 'TACHO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 101.60 mm): Hierarchical Label 'EEPROM_nWP'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 109.22 mm): Hierarchical Label 'MISO_GPIO19'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 121.92 mm): Hierarchical Label 'ID_SD'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 137.16 mm): Hierarchical Label 'RST_GPIO27'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 147.32 mm): Hierarchical Label 'SCL1_IO3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 149.86 mm): Hierarchical Label 'SDA1_IO2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 175.26 mm): Hierarchical Label 'GPIO_VREF'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 177.80 mm): Hierarchical Label 'SCL0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 180.34 mm): Hierarchical Label 'SDA0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 193.04 mm): Hierarchical Label 'PWR_BUT'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 195.58 mm): Hierarchical Label 'CC1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 198.12 mm): Hierarchical Label 'CC2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(69.85 mm, 203.20 mm): Hierarchical Label 'CAM_GPIO1'
+[footprint_link_issues]: 当前配置中不包含封装库 'CM5IO'
+    ; warning
+    @(119.38 mm, 134.62 mm): Symbol Module301 [ComputeModule5-CM5_GPIO]
+[lib_symbol_issues]: 当前配置不包含符号库 'CM5IO'
+    ; warning
+    @(119.38 mm, 134.62 mm): Symbol Module301 [ComputeModule5-CM5_GPIO]
+[footprint_link_issues]: 当前配置中不包含封装库 'CM5IO'
+    ; warning
+    @(119.38 mm, 238.76 mm): Symbol CN1 [SM02B-SRSS-TB(LF)(SN)]
+[lib_symbol_issues]: 当前配置不包含符号库 'CM5IO'
+    ; warning
+    @(119.38 mm, 238.76 mm): Symbol CN1 [SM02B-SRSS-TB(LF)(SN)]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(161.29 mm, 129.54 mm): Hierarchical Label 'DC_GPI25'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(161.29 mm, 134.62 mm): Hierarchical Label 'BL_GPIO24'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(161.29 mm, 139.70 mm): Hierarchical Label 'CS_GPIO18'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 96.52 mm): Hierarchical Label 'ETH_nLED_ACTIVITY'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 99.06 mm): Hierarchical Label 'nLED_SPEED_100_1000'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 101.60 mm): Hierarchical Label 'PWM'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 104.14 mm): Hierarchical Label 'nLED_ACTIVITY'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 109.22 mm): Hierarchical Label 'SCLK_GPIO21'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 111.76 mm): Hierarchical Label 'MOSI_GPIO20'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 121.92 mm): Hierarchical Label 'ID_SC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 195.58 mm): Hierarchical Label 'nRPIBOOT'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 198.12 mm): Hierarchical Label 'PI_nLED_PWR'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 200.66 mm): Hierarchical Label 'CAM_GPIO0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(163.83 mm, 203.20 mm): Hierarchical Label 'GLOBAL_EN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 81.28 mm): Label 'ETH_PI.TRD3_P'
+[net_not_bus_member]: 网络 /ETH_PI.TRD3_P 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(177.80 mm, 81.28 mm): Bus to wire entry
+    @(180.34 mm, 78.74 mm): Vertical Bus, length 2.54 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 83.82 mm): Label 'ETH_PI.TRD3_N'
+[net_not_bus_member]: 网络 /ETH_PI.TRD3_N 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(177.80 mm, 83.82 mm): Bus to wire entry
+    @(180.34 mm, 78.74 mm): Vertical Bus, length 2.54 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 88.90 mm): Label 'ETH_PI.TRD2_N'
+[net_not_bus_member]: 网络 /ETH_PI.TRD2_N 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(177.80 mm, 88.90 mm): Bus to wire entry
+    @(180.34 mm, 86.36 mm): Vertical Bus, length 2.54 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 91.44 mm): Label 'ETH_PI.TRD2_P'
+[net_not_bus_member]: 网络 /ETH_PI.TRD2_P 以图形方式连接到总线 /ETH_PI{ETH}, 但不是总线的成员
+    ; warning
+    @(177.80 mm, 91.44 mm): Bus to wire entry
+    @(180.34 mm, 86.36 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.D2_P 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 167.64 mm): Bus to wire entry
+    @(234.95 mm, 170.18 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.D2_N 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 170.18 mm): Bus to wire entry
+    @(234.95 mm, 170.18 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.D1_P 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 175.26 mm): Bus to wire entry
+    @(234.95 mm, 177.80 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.D1_N 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 177.80 mm): Bus to wire entry
+    @(234.95 mm, 177.80 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.D0_P 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 182.88 mm): Bus to wire entry
+    @(234.95 mm, 185.42 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.D0_N 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 185.42 mm): Bus to wire entry
+    @(234.95 mm, 187.96 mm): Vertical Bus, length 5.08 mm
+[net_not_bus_member]: 网络 /HDMI_PI.CK_P 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 190.50 mm): Bus to wire entry
+    @(234.95 mm, 187.96 mm): Vertical Bus, length 5.08 mm
+[net_not_bus_member]: 网络 /HDMI_PI.CK_N 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 193.04 mm): Bus to wire entry
+    @(234.95 mm, 193.04 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.SCL 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(237.49 mm, 205.74 mm): Bus to wire entry
+    @(234.95 mm, 208.28 mm): Vertical Bus, length 7.62 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 167.64 mm): Label 'HDMI_PI.D2_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 170.18 mm): Label 'HDMI_PI.D2_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 175.26 mm): Label 'HDMI_PI.D1_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 177.80 mm): Label 'HDMI_PI.D1_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 182.88 mm): Label 'HDMI_PI.D0_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 185.42 mm): Label 'HDMI_PI.D0_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 190.50 mm): Label 'HDMI_PI.CK_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 193.04 mm): Label 'HDMI_PI.CK_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.03 mm, 205.74 mm): Label 'HDMI_PI.SCL'
+[net_not_bus_member]: 网络 /USB2P.D_P 以图形方式连接到总线 /USB2P{USB}, 但不是总线的成员
+    ; warning
+    @(241.30 mm, 124.46 mm): Bus to wire entry
+    @(241.30 mm, 124.46 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /USB2P.D_N 以图形方式连接到总线 /USB2P{USB}, 但不是总线的成员
+    ; warning
+    @(241.30 mm, 127.00 mm): Bus to wire entry
+    @(241.30 mm, 127.00 mm): Vertical Bus, length 5.08 mm
+[net_not_bus_member]: 网络 /PCIE_PI.nCLKREQ 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 78.74 mm): Bus to wire entry
+    @(242.57 mm, 78.74 mm): Vertical Bus, length 21.59 mm
+[net_not_bus_member]: 网络 /PCIE_PI.nWAKE 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 81.28 mm): Bus to wire entry
+    @(242.57 mm, 83.82 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /PCIE_PI.PWR_EN 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 83.82 mm): Bus to wire entry
+    @(242.57 mm, 83.82 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /PCIE_PI.CLK_P 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 88.90 mm): Bus to wire entry
+    @(242.57 mm, 91.44 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /PCIE_PI.CLK_N 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 91.44 mm): Bus to wire entry
+    @(242.57 mm, 96.52 mm): Vertical Bus, length 5.08 mm
+[net_not_bus_member]: 网络 /PCIE_PI.RX_P 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 96.52 mm): Bus to wire entry
+    @(242.57 mm, 96.52 mm): Vertical Bus, length 5.08 mm
+[net_not_bus_member]: 网络 /PCIE_PI.RX_N 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 99.06 mm): Bus to wire entry
+    @(242.57 mm, 104.14 mm): Vertical Bus, length 5.08 mm
+[net_not_bus_member]: 网络 /PCIE_PI.TX_P 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 104.14 mm): Bus to wire entry
+    @(242.57 mm, 106.68 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /PCIE_PI.TX_N 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(242.57 mm, 106.68 mm): Bus to wire entry
+    @(242.57 mm, 106.68 mm): Vertical Bus, length 2.54 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(243.84 mm, 121.92 mm): Label 'USB2P.D_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(243.84 mm, 124.46 mm): Label 'USB2P.D_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 81.28 mm): Label 'PCIE_PI.nCLKREQ'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 83.82 mm): Label 'PCIE_PI.nWAKE'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 86.36 mm): Label 'PCIE_PI.PWR_EN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 91.44 mm): Label 'PCIE_PI.CLK_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 93.98 mm): Label 'PCIE_PI.CLK_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 99.06 mm): Label 'PCIE_PI.RX_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 101.60 mm): Label 'PCIE_PI.RX_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 106.68 mm): Label 'PCIE_PI.TX_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(250.19 mm, 109.22 mm): Label 'PCIE_PI.TX_N'
+[footprint_link_issues]: 当前配置中不包含封装库 'CM5IO'
+    ; warning
+    @(298.45 mm, 135.89 mm): Symbol Module302 [ComputeModule5-CM5_HSS]
+[lib_symbol_issues]: 当前配置不包含符号库 'CM5IO'
+    ; warning
+    @(298.45 mm, 135.89 mm): Symbol Module302 [ComputeModule5-CM5_HSS]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(331.47 mm, 78.74 mm): Hierarchical Label 'USBOTG_ID'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(334.01 mm, 144.78 mm): Label 'HDMI_PI.CEC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(334.01 mm, 147.32 mm): Label 'HDMI_PI.HOTPLUG'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(334.01 mm, 205.74 mm): Label 'HDMI_PI.SDA'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(335.28 mm, 93.98 mm): Hierarchical Label 'VBUS_EN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(337.82 mm, 114.30 mm): Label 'DPHY0_P.C_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(337.82 mm, 116.84 mm): Label 'DPHY0_P.C_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(342.90 mm, 83.82 mm): Label 'USB_PI.D_N'
+[net_not_bus_member]: 网络 /USB_PI.D_N 以图形方式连接到总线 /USB_PI{USB}, 但不是总线的成员
+    ; warning
+    @(342.90 mm, 83.82 mm): Bus to wire entry
+    @(345.44 mm, 72.39 mm): Vertical Bus, length 8.89 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(342.90 mm, 86.36 mm): Label 'USB_PI.D_P'
+[net_not_bus_member]: 网络 /USB_PI.D_P 以图形方式连接到总线 /USB_PI{USB}, 但不是总线的成员
+    ; warning
+    @(345.44 mm, 83.82 mm): Bus to wire entry
+    @(345.44 mm, 81.28 mm): Vertical Bus, length 2.54 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(345.44 mm, 91.44 mm): Label 'PCIE_PI.nRST'
+[net_not_bus_member]: 网络 /PCIE_PI.nRST 以图形方式连接到总线 /PCIE_PI{PCIE}, 但不是总线的成员
+    ; warning
+    @(346.71 mm, 91.44 mm): Bus to wire entry
+    @(349.25 mm, 88.90 mm): Vertical Bus, length 31.75 mm
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 99.06 mm): Label 'DPHY0_P.D0_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 101.60 mm): Label 'DPHY0_P.D0_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 106.68 mm): Label 'DPHY0_P.D1_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 109.22 mm): Label 'DPHY0_P.D1_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 121.92 mm): Label 'DPHY0_P.D2_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 124.46 mm): Label 'DPHY0_P.D2_P'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 129.54 mm): Label 'DPHY0_P.D3_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(351.79 mm, 132.08 mm): Label 'DPHY0_P.D3_P'
+[footprint_link_issues]: 当前配置中不包含封装库 'Antmicro-footprints'
+    ; warning
+    @(356.87 mm, 242.57 mm): Symbol M303 [Compute-Module-4_H1.5mm]
+[lib_symbol_issues]: 当前配置不包含符号库 'CM5IO'
+    ; warning
+    @(356.87 mm, 242.57 mm): Symbol M303 [Compute-Module-4_H1.5mm]
+[net_not_bus_member]: 网络 /HDMI_PI.CEC 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(359.41 mm, 144.78 mm): Bus to wire entry
+    @(361.95 mm, 147.32 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.HOTPLUG 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(359.41 mm, 147.32 mm): Bus to wire entry
+    @(361.95 mm, 147.32 mm): Vertical Bus, length 2.54 mm
+[net_not_bus_member]: 网络 /HDMI_PI.SDA 以图形方式连接到总线 /HDMI_PI{HDMI}, 但不是总线的成员
+    ; warning
+    @(359.41 mm, 205.74 mm): Bus to wire entry
+    @(361.95 mm, 208.28 mm): Vertical Bus, length 7.62 mm
+
+ ** ERC messages: 176  Errors 60  Warnings 116
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

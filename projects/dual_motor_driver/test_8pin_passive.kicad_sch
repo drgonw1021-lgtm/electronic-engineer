@@ -1,0 +1,64 @@
+(kicad_sch
+	(version 20241209)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "28FA302F-560C-46F9-8FE4-16FEE423B502")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Test_IC"
+			(pin_numbers (hide yes))
+			(pin_names (offset 0.254))
+			(exclude_from_sim no)
+			(in_bom yes) (on_board yes)
+			(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27)) (justify left)))
+			(property "Value" "Test_IC" (at 0 -12.7 0) (effects (font (size 1.27 1.27)) (justify left)))
+			(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "Test 8-pin IC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(symbol "Test_IC_0_1"
+				(rectangle (start -7.62 -10.16) (end 7.62 10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+				(text "Test_IC" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			)
+			(symbol "Test_IC_1_1"
+
+				(pin passive line (at -10.16 5.08 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at -10.16 0 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at -10.16 -2.54 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at -10.16 -5.08 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at 10.16 -5.08 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at 10.16 -2.54 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at 10.16 0 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))
+
+				(pin passive line (at 10.16 5.08 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))
+
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Test_IC")
+		(at 5000 5000 0)
+		(unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes)
+		(uuid "D91ADC75-89EF-466E-9F6D-6B5306415985")
+		(property "Reference" "U1" (at 5000 5000 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "Test_IC" (at 5000 5000 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 5000 5000 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 5000 5000 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5BDD01C1-477B-4394-92F3-EAD99A26E0D4"))
+		(pin "2" (uuid "CBE97F84-E677-4600-AC19-6A1CEC33342F"))
+		(pin "3" (uuid "75547895-61D2-48CB-987E-F41DC41FE0BF"))
+		(pin "4" (uuid "91D65F16-3844-4ACA-8C40-8B2EF959994D"))
+		(pin "5" (uuid "48C34CD6-9985-4F09-82CA-524F9A5ADB0C"))
+		(pin "6" (uuid "70E56DCB-15FC-4F8A-AF1D-54BE4EA55C9F"))
+		(pin "7" (uuid "C96824E8-35C7-4D45-B413-750EC10DBEA9"))
+		(pin "8" (uuid "17022B49-FF70-43DF-918A-BD5F2FEDF12C"))
+
+		(instances (project "" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "U1") (unit 1))))
+	)
+)

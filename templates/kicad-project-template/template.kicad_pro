@@ -1,0 +1,53 @@
+{
+  "$schema": "https://kicad.org/schemas/kicad_project.json",
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.15,
+        "copper_text_size_v": 1.0,
+        "copper_text_size_h": 1.0,
+        "copper_text_thickness": 0.15,
+        "other_line_width": 0.1,
+        "silk_line_width": 0.1,
+        "silk_text_size_v": 1.0,
+        "silk_text_size_h": 1.0,
+        "silk_text_thickness": 0.15,
+        "pcb_text_size_v": 1.0,
+        "pcb_text_size_h": 1.0,
+        "pcb_text_thickness": 0.15
+      }
+    },
+    "design_rules": {
+      "min_clearance": 0.1524,
+      "min_track_width": 0.1524,
+      "min_annular_ring": 0.127,
+      "min_via_diameter": 0.6,
+      "min_via_hole": 0.3,
+      "min_microvia_diameter": 0.4,
+      "min_microvia_hole": 0.15
+    },
+    "layer_presets": [
+      {
+        "name": "2-layer",
+        "layers": ["F_Cu", "B_Cu"],
+        "copper_thickness": [0.035, 0.035]
+      },
+      {
+        "name": "4-layer",
+        "layers": ["F_Cu", "In1_Cu", "In2_Cu", "B_Cu"],
+        "copper_thickness": [0.035, 0.035, 0.035, 0.035]
+      }
+    ]
+  },
+  "schematic": {
+    "erc": {
+      "erc_enable": true
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0
+  }
+}

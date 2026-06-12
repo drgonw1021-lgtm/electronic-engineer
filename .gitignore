@@ -1,0 +1,50 @@
+# OpenClaw 智能体配置（不上传）
+.openclaw/
+
+# KiCad 历史文件（子模块问题）
+.history/
+*.history/
+
+# 内部交接文档
+INBOX.md
+HANDOVER.md
+
+# 记忆系统
+memory/
+
+# 学习日志
+.learnings/
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# KiCad 临时文件
+*-backups/
+*-cache.lib
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.kicad_pro-bak
+
+# 固件编译产物
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+
+# 系统文件
+desktop.ini
